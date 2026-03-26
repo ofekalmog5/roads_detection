@@ -1,0 +1,42 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# training artifacts
+checkpoints/
+outputs/
+results/
+
+# local logs
+*.log
+app_log.txt
+
+# geospatial and dataset artifacts
+data/
+SN3_roads_sample/
+*.tar.gz
+*.tif
+*.tiff
+*.aux.xml
+*.vrt
+*.dbf
+*.shp
+*.shx
+*.cpg
+*.qmd
+*.prj
+
+# frontend
+web_app/node_modules/
+web_app/dist/
+
+# packages / wheels
+packages/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
